@@ -1,2 +1,29 @@
-# galti-mistake-tracker
-A mistake tracker for IIT-JAM Maths students
+# Galti: a mistake tracker for JAM Maths
+
+**Students check a wrong answer once and move on. Galti brings each mistake back until they get it right.**
+
+![Galti on a laptop, with example mistakes](screenshot.png)
+
+**Try it:** https://tehriavipul-alt.github.io/galti-mistake-tracker/
+
+## What it does
+- **Add a mistake in under a minute:** topic, what went wrong, and what to do next time.
+- **Revise on the right day:** each one returns after 1, 3, 7 and 14 days, and always before the exam.
+- **See weak topics:** which ones cost the most, and why.
+- **Keep it private:** everything stays in the student's own browser.
+
+## Product decisions
+| Choice | Why |
+| --- | --- |
+| No login | The first mistake should take a minute, not a sign-up |
+| Five fixed reasons | Quick to tap, and they show a pattern that free text wouldn't |
+| "Not yet" goes back to day 1 | Seeing a solution isn't the same as knowing it |
+| Weekly count is copied by hand | It measures the pilot without tracking anyone |
+
+Read the [product requirements](docs/PRD.md) and the [pilot plan](docs/pilot-plan.md).
+
+## Status
+The first version works. The pilot with students hasn't started, so there are no results yet.
+
+## How it's built
+One HTML file with plain JavaScript. To run it, open `index.html`.
