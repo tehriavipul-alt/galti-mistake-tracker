@@ -18,12 +18,15 @@
 | No login | The first mistake should take a minute, not a sign-up |
 | Five fixed reasons | Quick to tap, and they show a pattern that free text wouldn't |
 | "Not yet" goes back to day 1 | Seeing a solution isn't the same as knowing it |
-| Weekly count is copied by hand | It measures the pilot without tracking anyone |
+| Weekly count is copied by hand | It shows use without tracking anyone |
 
-Read the [product requirements](docs/PRD.md) and the [pilot plan](docs/pilot-plan.md).
+Read the [product requirements](docs/PRD.md) and the [research](docs/research.md).
+
+## Why build another mistake tracker?
+I compared five existing ones. None mentions JAM Maths topics or planning around the exam date. Galti has the JAM Maths syllabus built in, and brings every mistake back before exam day.
 
 ## Status
-The first version works. The pilot with students hasn't started, so there are no results yet.
+The first version works. It is based on desk research and hasn't been tested with students yet.
 
 ## How it's built
 One HTML file with plain JavaScript. To run it, open `index.html`.
